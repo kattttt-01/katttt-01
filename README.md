@@ -8,7 +8,7 @@ Actualmente soy estudiante de **Administración de Sistemas en Red**, orientado 
 
 - **Infraestructura de red**: fundamentos teórico-prácticos en detalle (TCP/IP, VLANs, enrutamiento, DNS, TLS).
 - **Monitorización y análisis de tráfico orientado a seguridad**: Wireshark y tcpdump, con foco en detección de comportamiento anómalo.
-- **Herramientas SIEM**: aprendizaje y laboratorio con [Wazuh / Elastic / Sentinel — *rellena lo que uses*].
+- **Herramientas SIEM**: aprendizaje y laboratorio con [Wazuh / Elastic / Sentinel ]
 - **Gestión de sistemas**: Windows y Linux, con scripting fluido en **PowerShell, Bash y Python** para automatizar parsing de logs y triaje de alertas.
 - **Cloud básico**: nociones de seguridad en **AWS y Azure**.
 
@@ -20,10 +20,10 @@ Actualmente soy estudiante de **Administración de Sistemas en Red**, orientado 
 
 ## Stack y herramientas
 
-**Redes y tráfico:** Wireshark · tcpdump · [GNS3 / EVE-NG — *opcional*]  
+**Redes y tráfico:** Wireshark · tcpdump  
 **Sistemas:** Windows Server · Linux (systemd, firewalld/nftables, SSH)  
 **Scripting:** PowerShell · Bash · Python  
-**SIEM / Monitorización:** [Wazuh / Elastic / Splunk / Sentinel — *lo que estés usando*]  
+**SIEM / Monitorización:** [Wazuh / Elastic / Splunk / Sentinel ]
 **Cloud:** AWS · Azure (nivel básico)
 
 ## Repositorios destacados
