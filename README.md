@@ -1,49 +1,47 @@
-# Hola! soy Kat
+# Hi!👋 I'm Fátima (Kat)
 
-Actualmente soy estudiante de **Administración de Sistemas en Red**, orientado a **Security Operations (SOC / Blue Team)**. Me interesa especialmente la parte de **detección**: entender el tráfico, leer los logs y responder a incidentes con método.
+I'm currently a **Network Systems Administration** student, focused on **Security Operations (SOC / Blue Team)**. I'm particularly interested in the detection side of cybersecurity: understanding network traffic, analyzing logs, and responding to incidents methodically.
 
 ---
 
-## En qué estoy trabajando ahora
+## What I'm currently working on
 
-- **Infraestructura de red**: fundamentos teórico-prácticos en detalle (TCP/IP, VLANs, enrutamiento, DNS, TLS).
-- **Monitorización y análisis de tráfico orientado a seguridad**: Wireshark y tcpdump, con foco en detección de comportamiento anómalo.
-- **Herramientas SIEM**: aprendizaje y laboratorio con [Wazuh / Elastic / Sentinel ]
-- **Gestión de sistemas**: Windows y Linux, con scripting fluido en **PowerShell, Bash y Python** para automatizar parsing de logs y triaje de alertas.
-- **Cloud básico**: nociones de seguridad en **AWS y Azure**.
+- **Network Infrastructure**: In-depth theoretical and practical fundamentals (TCP/IP, VLANs, routing, DNS, TLS).
+- **Security-focused Network Monitoring and Traffic Analysis**: Wireshark and tcpdump, with a focus on detecting anomalous behavior.
+- **SIEM Tools**: Learning and hands-on lab work with Wazuh, Elastic, and Sentinel.
+- **System Administration**: Windows and Linux, with scripting skills in **PowerShell, Bash, and Python** to automate log parsing and alert triage.
+- **Cloud Fundamentals**: Basic knowledge of security in **AWS and Azure**.
 
-## Certificaciones en curso
+## Certifications in Progress
 
 - CompTIA Security+
 - CCNA
 - WCA-101 (Wireshark)
 
-## Stack y herramientas
+## Tech Stack and Tools
 
-**Redes y tráfico:** Wireshark · tcpdump  
-**Sistemas:** Windows Server · Linux (systemd, firewalld/nftables, SSH)  
+**Networking and Traffic Analysis:** Wireshark · tcpdump  
+**Operating Systems:** Windows Server · Linux (systemd, firewalld/nftables, SSH)  
 **Scripting:** PowerShell · Bash · Python  
-**SIEM / Monitorización:** [Wazuh / Elastic / Splunk / Sentinel ]
-**Cloud:** AWS · Azure (nivel básico)
+**SIEM / Monitoring:** Wazuh · Elastic · Splunk · Sentinel  
+**Cloud:** AWS · Azure (Basic level)
 
-## Repositorios destacados
+## Featured Repository
 
-| Repositorio | Qué encontrarás |
-|-------------|-----------------|
-| [`security-labs`](https://github.com/katttt-01/security-labs) | Laboratorios de detección, reglas SIEM y análisis de tráfico *(en construcción)* |
-| [`ctf-writeups`](https://github.com/katttt-01/ctf-writeups) | Writeups de Root-Me y otras plataformas, con enfoque en análisis |
-| [`sysadmin-scripts`](https://github.com/katttt-01/sysadmin-scripts) | Scripts reutilizables de administración en PowerShell, Bash y Python |
+| Repository | Description |
+|-------------|-------------|
+| [`rootme-scripts`](https://github.com/katttt-01/rootme-scripts) | Scripts and solutions for Root-Me challenges, focused on cybersecurity and technical problem-solving. |
 
-## Práctica continua
+## Continuous Learning and Practice
 
-- **Root-Me**: resolución de retos de análisis de tráfico, forense y web.
-- **Laboratorios propios**: simulación de ataques y detección en SIEM *(documentado en `security-labs`)*.
+- **Root-Me**: Solving network traffic analysis, digital forensics, and web security challenges.
+- **Personal Labs**: Practicing cybersecurity techniques and documenting my progress.
 
-##  Contacto
+## Contact
 
 - GitHub: [@katttt-01](https://github.com/katttt-01)
-- LinkedIn / correo — fpandrade97@gmail.com 
+- Email: fpandrade97@gmail.com
 
 ---
 
-*Este perfil se actualiza a medida que avanzo en mi formación y en mis laboratorios.*
+*This profile is updated as I continue developing my skills and progressing in my cybersecurity journey.*
